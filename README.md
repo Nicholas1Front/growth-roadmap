@@ -8,31 +8,53 @@ Plano contínuo de desenvolvimento profissional com foco equilibrado em **Backen
 
 Desenvolver capacidade de **projetar, implementar, testar, operar e explicar sistemas reais**. Cursos e certificações apoiam esse objetivo; não substituem projetos e prática.
 
-## Painel de acompanhamento
+## Navegação
 
 - [Roadmap de 12 semanas](docs/ROADMAP.md)
 - [Método de estudo e conclusão](docs/STUDY-METHOD.md)
 - [Projetos e laboratórios](docs/PROJECTS.md)
 - [Cursos, documentação e certificações](docs/LEARNING-RESOURCES.md)
+- [Todas as tarefas (Issues)](../../issues)
 
-### GitHub Projects
+## GitHub Projects — Developer Growth Board
 
-Crie um Project vinculado a este repositório com o nome **Developer Growth Board**.
+O quadro visual deve ser criado no GitHub Projects e vinculado a este repositório. A integração usada para preparar os arquivos e Issues não disponibiliza a criação/configuração de Projects v2; por isso, esta etapa visual precisa ser feita pela interface do GitHub.
 
-Campos recomendados:
+**Configuração recomendada**
+
+Campos:
 - **Status:** Backlog, Ready, In progress, Blocked, In review, Done
 - **Track:** Learn, Practice, Apply, Credential, Project
 - **Area:** Architecture, Backend, AI, DevOps/Cloud, Data, Security, Career
 - **Effort:** XS, S, M, L
 - **Cycle:** Cycle 1, Cycle 2, Cycle 3, Continuous
 
-Visualizações recomendadas:
-1. **Board:** agrupado por Status (visão diária).
+Visualizações:
+1. **Board:** agrupado por Status (acompanhamento diário).
 2. **Roadmap:** agrupado por Cycle (visão de médio prazo).
-3. **By track:** agrupado por Track (equilíbrio entre aprender, praticar e aplicar).
-4. **This week:** filtro para itens em andamento e prontos.
+3. **By track:** agrupado por Track (equilíbrio das trilhas).
+4. **This week:** itens Ready e In progress.
 
-Adicione as Issues deste repositório ao Project. Não é necessário transformar cada leitura em uma Issue: crie Issues para entregas verificáveis.
+Adicione as Issues deste repositório ao Project. Não transforme cada leitura em Issue; use Issues para entregas verificáveis.
+
+## Issues iniciais
+
+### Ciclo 1 — Arquitetura
+1. [Definir problema, requisitos e escopo do TaskMarket](issues/1)
+2. [Desenhar módulos e limites do monólito modular](issues/2)
+3. [Criar diagramas C4 e registrar decisões arquiteturais](issues/3)
+4. [Melhorar uma área do services_api com testes e CI](issues/4)
+
+### Ciclo 2 — IA conversacional e agentes
+5. [Construir fundamentos de LLM e IA conversacional](issues/5)
+6. [Implementar structured outputs e tool calling](issues/6)
+7. [Criar assistente com ferramentas e avaliação](issues/7)
+
+### Ciclo 3 — Sistemas distribuídos e operação
+8. [Praticar cache Redis e invalidação no services_api](issues/8)
+9. [Implementar worker e processamento assíncrono](issues/9)
+10. [Testar concorrência, transações e estoque](issues/10)
+11. [Consolidar CI, health checks e observabilidade básica](issues/11)
 
 ## Como usar
 
@@ -45,7 +67,7 @@ Adicione as Issues deste repositório ao Project. Não é necessário transforma
 ## Distribuição inicial
 
 Referência de 6 horas por semana, ajustável:
-- 1h30 — aprender algo novo com curso ou explicação guiada.
+- 1h30 — aprender algo novo com explicação guiada.
 - 1h — praticar fundamentos já conhecidos.
 - 1h — teoria e análise de decisões técnicas.
 - 2h — construir ou melhorar projetos.
@@ -67,4 +89,4 @@ Referência de 6 horas por semana, ajustável:
 
 ## Primeiro passo
 
-Comece pelas Issues do **Ciclo 1**. A primeira entrega é definir requisitos e limites dos módulos do TaskMarket, não implementar o marketplace inteiro.
+Comece pela [Issue 1](issues/1): definir requisitos e limites do TaskMarket, não implementar o marketplace inteiro.
