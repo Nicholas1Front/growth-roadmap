@@ -37,6 +37,25 @@ Plano inicial equilibrado; semanas são referências flexíveis. Base: aproximad
 
 **Entregas:** pipeline CI, worker simples, compra consistente, testes de concorrência e documentação operacional.
 
+## Laboratório complementar — Messenger Lab
+Este laboratório foi adicionado para aprofundar arquitetura monolítica, comunicação em tempo real e microsserviços com o mesmo domínio. Ele **não substitui o TaskMarket nem altera a sequência dos três ciclos acima**.
+
+- Primeiro: mensageiro privado em monólito modular, com HTTP, Socket.IO, PostgreSQL e testes.
+- Depois: branch experimental de microsserviços, com Auth, Chat e Realtime separados.
+- Introduzir RabbitMQ somente quando o fluxo de mensagens persistidas estiver funcionando; começar com um evento simples (`MessageCreated`).
+- Evoluir para retries, ACK/NACK, idempotência e DLQ após entender o fluxo básico.
+- Reutilizar a mesma infraestrutura PostgreSQL/Redis no laboratório, mantendo propriedade lógica dos dados por serviço.
+- Documentar C4, contratos, eventos, ADRs e comparação de trade-offs.
+
+O escopo, as etapas e as exclusões estão detalhados em [MESSENGER-LAB.md](MESSENGER-LAB.md) e na visão geral de [PROJECTS.md](PROJECTS.md).
+
+## Credenciais em paralelo
+- Manter no máximo uma preparação de certificação ativa junto ao projeto principal.
+- Começar pela ementa e pelo simulado gratuito iSAQB CPSA-F; adiar o exame pago até ter base e orçamento.
+- Fazer Solace SCEDAP após a primeira implementação de Producer/Consumer com RabbitMQ.
+- Deixar credenciais de IA para o ciclo de IA e credenciais de cloud para a trilha de cloud/DevOps.
+- Consultar [LEARNING-RESOURCES.md](LEARNING-RESOURCES.md) para custos, pré-requisitos e links oficiais.
+
 ## Rotina semanal (6h)
 | Bloco | Tempo |
 |---|---:|
@@ -51,3 +70,4 @@ Plano inicial equilibrado; semanas são referências flexíveis. Base: aproximad
 - Conceito pouco claro: manter no próximo ciclo e experimentar em exemplo pequeno.
 - Não adotar framework, broker ou cloud sem problema concreto.
 - Ao fim de cada ciclo, revisar evidências e replanejar.
+- Não tocar TaskMarket, Messenger Lab e blue_admin como três projetos ativos ao mesmo tempo; escolher um foco principal e manter os demais em ritmo de manutenção.
